@@ -1,16 +1,23 @@
-## Hi there 👋
+Hi, I'm Kim Chae Un 👋
 
-<!--
-**fatecharge/fatecharge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at Hankuk University of Foreign Studies | Aspiring Web Developer
 
-Here are some ideas to get you started:
+🙋 About Me
+🎓 B.S. Computer Science @ Hankuk University of Foreign Studies (2024 - Present)
+🌱 Currently learning web development and building my foundations in HTML
+🎯 Goals: master HTML structure, learn CSS styling & layouts, and implement interactive JavaScript
+🛠 Skills
+Area	Skills
+Markup	HTML5
+Tools	Basic Terminal, Git, GitHub
+Other	Problem Solving
+Learning	CSS, JavaScript
+📌 Projects
+Project	Description
+Personal Portfolio	A personal portfolio & bio page built with HTML and CSS
+🌐 Portfolio
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👉 https://github.com/fatecharge
+
+📫 Contact
+Email: fatecharge@hufs.ac.kr
